@@ -117,5 +117,12 @@
       "result"
     ],
     "slug": "uefa.champions"
+  },
+  "401938080": {
+    "kickoff": "2026-12-15T20:00:00+00:00",
+    "sent": [
+      "early"
+    ],
+    "slug": "esp.copa_del_rey"
   }
 }
